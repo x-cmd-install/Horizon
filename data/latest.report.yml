@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-03T00:40:19Z
+  collectedAt: 2026-12-04T02:29:33Z
 timeline:
   created: 2026-02-20
   lastCommit: 2026-12-02
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 15606
+  star: 15647
   watcher: 38
-  fork: 2277
+  fork: 2282
   release: 0
   contributor: 56
   pullRequest: 162
@@ -29,23 +29,23 @@ language:
 totalBytes: 1117904
 recent:
   last30d:
-    since: 2026-11-03
+    since: 2026-11-04
     release: 0
-    mergedPR: 38
+    mergedPR: 21
     openPR: 6
     closedIssue: 6
     openIssue: 1
     commit: 39
   last60d:
-    since: 2026-10-04
+    since: 2026-10-05
     release: 0
     mergedPR: 49
     openPR: 6
-    closedIssue: 21
+    closedIssue: 20
     openIssue: 2
     commit: 98
   last90d:
-    since: 2026-09-04
+    since: 2026-09-05
     release: 0
     mergedPR: 51
     openPR: 6
@@ -53,15 +53,15 @@ recent:
     openIssue: 2
     commit: 108
   last180d:
-    since: 2026-06-06
+    since: 2026-06-07
     release: 0
-    mergedPR: 66
+    mergedPR: 65
     openPR: 6
     closedIssue: 40
     openIssue: 2
     commit: 189
   last360d:
-    since: 2025-12-08
+    since: 2025-12-09
     release: 0
     mergedPR: 103
     openPR: 6
@@ -69,7 +69,7 @@ recent:
     openIssue: 2
     commit: 363
   last720d:
-    since: 2024-12-13
+    since: 2024-12-14
     release: 0
     mergedPR: 103
     openPR: 6
@@ -85,7 +85,7 @@ total:
   commit: 401
 ---
 path: /home/runner/.x-repo/github.com/Thysrael/Horizon
-collectedAt: 2026-12-03T00:40:21Z
+collectedAt: 2026-12-04T02:29:34Z
 loc:
   Python:
     code: 25124
