@@ -32,22 +32,22 @@ Total: **28,665** lines of code across **163** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 15,921 · **Forks**: 2,321 · **Open issues**: 77 · **Contributors**: 59
+- **Stars**: 15,936 · **Forks**: 2,328 · **Open issues**: 77 · **Contributors**: 59
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 110 · **Open PRs**: 6 · **Closed issues**: 74 · **Open issues**: 3 · **Commits**: 409
+- **Releases**: 0 · **Merged PRs**: 110 · **Open PRs**: 7 · **Closed issues**: 74 · **Open issues**: 3 · **Commits**: 409
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 23 | 6 | 6 | 2 | 31 |
-| last60d | 2026-10-14 | 0 | 55 | 6 | 15 | 3 | 101 |
-| 90d | 2026-09-14 | 0 | 57 | 6 | 23 | 3 | 109 |
-| last180d | 2026-06-16 | 0 | 70 | 6 | 35 | 3 | 185 |
-| 360d | 2025-12-18 | 0 | 109 | 6 | 73 | 3 | 371 |
-| last720d | 2024-12-23 | 0 | 109 | 6 | 73 | 3 | 409 |
+| 30d | 2026-11-14 | 0 | 20 | 7 | 6 | 2 | 31 |
+| last60d | 2026-10-15 | 0 | 55 | 7 | 15 | 3 | 101 |
+| 90d | 2026-09-15 | 0 | 57 | 7 | 23 | 3 | 109 |
+| last180d | 2026-06-17 | 0 | 70 | 7 | 35 | 3 | 185 |
+| 360d | 2025-12-19 | 0 | 109 | 7 | 73 | 3 | 371 |
+| last720d | 2024-12-24 | 0 | 109 | 7 | 73 | 3 | 409 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for Horizon lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:16:35Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:07:50Z._
