@@ -14,11 +14,11 @@ x install Horizon
 
 ## Code insight
 
-Total: **29,134** lines of code across **164** files in the top 5 languages.
+Total: **29,193** lines of code across **164** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 26,142 | 339 | 5,134 | 148 |
+| Python | 26,201 | 340 | 5,144 | 148 |
 | Json | 1,288 | 0 | 0 | 11 |
 | Svg | 1,235 | 0 | 0 | 3 |
 | Css | 150 | 14 | 27 | 1 |
@@ -32,22 +32,22 @@ Total: **29,134** lines of code across **164** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 15,944 · **Forks**: 2,331 · **Open issues**: 77 · **Contributors**: 65
+- **Stars**: 15,951 · **Forks**: 2,332 · **Open issues**: 77 · **Contributors**: 65
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 117 · **Open PRs**: 0 · **Closed issues**: 75 · **Open issues**: 2 · **Commits**: 416
+- **Releases**: 0 · **Merged PRs**: 118 · **Open PRs**: 0 · **Closed issues**: 75 · **Open issues**: 2 · **Commits**: 417
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 25 | 0 | 7 | 1 | 38 |
-| last60d | 2026-10-16 | 0 | 62 | 0 | 16 | 2 | 108 |
-| 90d | 2026-09-16 | 0 | 64 | 0 | 24 | 2 | 116 |
-| last180d | 2026-06-18 | 0 | 77 | 0 | 36 | 2 | 192 |
-| 360d | 2025-12-20 | 0 | 116 | 0 | 74 | 2 | 378 |
-| last720d | 2024-12-25 | 0 | 116 | 0 | 74 | 2 | 416 |
+| 30d | 2026-11-16 | 0 | 25 | 0 | 7 | 1 | 39 |
+| last60d | 2026-10-17 | 0 | 63 | 0 | 16 | 2 | 109 |
+| 90d | 2026-09-17 | 0 | 64 | 0 | 24 | 2 | 117 |
+| last180d | 2026-06-19 | 0 | 78 | 0 | 36 | 2 | 193 |
+| 360d | 2025-12-21 | 0 | 117 | 0 | 74 | 2 | 379 |
+| last720d | 2024-12-26 | 0 | 117 | 0 | 74 | 2 | 417 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for Horizon lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:48:45Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:32:07Z._
