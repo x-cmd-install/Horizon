@@ -14,11 +14,11 @@ x install Horizon
 
 ## Code insight
 
-Total: **29,527** lines of code across **168** files in the top 5 languages.
+Total: **30,004** lines of code across **171** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 26,849 | 319 | 5,293 | 154 |
+| Python | 27,319 | 332 | 5,399 | 157 |
 | Svg | 1,235 | 0 | 0 | 3 |
 | Json | 974 | 0 | 0 | 9 |
 | Css | 150 | 14 | 27 | 1 |
@@ -30,24 +30,29 @@ Total: **29,527** lines of code across **168** files in the top 5 languages.
 - **Homepage**: <https://www.horizon1123.top>
 - **License**: MIT
 
+## Release
+
+- **Latest**: `v2.0.0` (2026-12-24)
+- **Last commit**: 2026-12-25
+
 ## Popularity
 
-- **Stars**: 16,497 · **Forks**: 2,417 · **Open issues**: 78 · **Contributors**: 69
+- **Stars**: 17,263 · **Forks**: 2,490 · **Open issues**: 83 · **Contributors**: 72
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 131 · **Open PRs**: 1 · **Closed issues**: 77 · **Open issues**: 1 · **Commits**: 452
+- **Releases**: 1 · **Merged PRs**: 138 · **Open PRs**: 3 · **Closed issues**: 81 · **Open issues**: 2 · **Commits**: 463
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 32 | 1 | 7 | 0 | 61 |
-| last60d | 2026-10-25 | 0 | 68 | 1 | 11 | 1 | 123 |
-| 90d | 2026-09-25 | 0 | 76 | 1 | 25 | 1 | 148 |
-| last180d | 2026-06-27 | 0 | 90 | 1 | 38 | 1 | 217 |
-| 360d | 2025-12-29 | 0 | 130 | 1 | 77 | 1 | 413 |
-| last720d | 2025-01-03 | 0 | 130 | 1 | 77 | 1 | 452 |
+| 30d | 2026-11-25 | 1 | 39 | 3 | 10 | 1 | 72 |
+| last60d | 2026-10-26 | 1 | 75 | 3 | 15 | 2 | 134 |
+| 90d | 2026-09-26 | 1 | 83 | 3 | 29 | 2 | 159 |
+| last180d | 2026-06-28 | 1 | 96 | 3 | 42 | 2 | 228 |
+| 360d | 2025-12-30 | 1 | 137 | 3 | 81 | 2 | 424 |
+| last720d | 2025-01-04 | 1 | 137 | 3 | 81 | 2 | 463 |
 
 ## Improve this data
 
@@ -58,4 +63,4 @@ Install metadata for Horizon lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:15:34Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:24:22Z._
