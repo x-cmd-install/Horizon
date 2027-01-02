@@ -1,0 +1,157 @@
+about:
+  description: "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达"
+  license: MIT
+  homepage: https://www.horizon1123.top
+  head: 48e6b1d
+  archived: false
+  latestVersion: "v2.2.0"
+  latestRelease: "v2.2.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:27:54Z
+timeline:
+  created: 2026-02-20
+  lastCommit: 2027-01-02
+  lastVersion: 2027-01-02
+  lastRelease: 2027-01-02
+  lastPrerelease: 
+popularity:
+  star: 25354
+  watcher: 84
+  fork: 3245
+  release: 3
+  contributor: 137
+  pullRequest: 423
+  issue: 138
+language:
+  Python: 1594021
+  Shell: 3247
+  Dockerfile: 1975
+totalBytes: 1599243
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 3
+    mergedPR: 208
+    openPR: 5
+    closedIssue: 62
+    openIssue: 1
+    commit: 342
+  last60d:
+    since: 2026-11-03
+    release: 3
+    mergedPR: 249
+    openPR: 5
+    closedIssue: 69
+    openIssue: 1
+    commit: 410
+  last90d:
+    since: 2026-10-04
+    release: 3
+    mergedPR: 260
+    openPR: 5
+    closedIssue: 84
+    openIssue: 2
+    commit: 440
+  last180d:
+    since: 2026-07-06
+    release: 3
+    mergedPR: 272
+    openPR: 5
+    closedIssue: 93
+    openIssue: 2
+    commit: 505
+  last360d:
+    since: 2026-01-07
+    release: 3
+    mergedPR: 314
+    openPR: 5
+    closedIssue: 136
+    openIssue: 2
+    commit: 705
+  last720d:
+    since: 2025-01-12
+    release: 3
+    mergedPR: 314
+    openPR: 5
+    closedIssue: 136
+    openIssue: 2
+    commit: 754
+total:
+  release: 3
+  mergedPR: 314
+  openPR: 5
+  closedIssue: 136
+  openIssue: 2
+  commit: 754
+---
+path: /home/runner/.x-repo/github.com/Thysrael/Horizon
+collectedAt: 2027-01-02T07:27:56Z
+loc:
+  Python:
+    code: 34481
+    comments: 472
+    blanks: 6797
+    files: 192
+  Json:
+    code: 1382
+    comments: 0
+    blanks: 0
+    files: 19
+  Svg:
+    code: 1114
+    comments: 1
+    blanks: 0
+    files: 3
+  Css:
+    code: 175
+    comments: 15
+    blanks: 28
+    files: 1
+  JavaScript:
+    code: 123
+    comments: 4
+    blanks: 15
+    files: 1
+  Yaml:
+    code: 104
+    comments: 18
+    blanks: 2
+    files: 3
+  Xml:
+    code: 75
+    comments: 0
+    blanks: 0
+    files: 3
+  Sh:
+    code: 68
+    comments: 16
+    blanks: 16
+    files: 2
+  Toml:
+    code: 65
+    comments: 1
+    blanks: 5
+    files: 1
+  Html:
+    code: 51
+    comments: 0
+    blanks: 0
+    files: 3
+  Dockerfile:
+    code: 38
+    comments: 10
+    blanks: 9
+    files: 1
+  Markdown:
+    code: 0
+    comments: 4930
+    blanks: 1635
+    files: 45
+total:
+  code: 38827
+  comments: 5510
+  blanks: 8544
+  files: 274
+---
+
+---
